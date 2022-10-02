@@ -1,4 +1,3 @@
-# Euclidean constructions
 ![imatgee-capcalera-2](https://user-images.githubusercontent.com/47604392/193413026-c074e929-aaa7-4aee-a3ef-b872bbe0fc6b.jpg)
 
 The geometry of Euclid is built upon assumptions regarding the coexistence of elements. The instruments allowed to be used in Euclidean constructions are compass and straightedge. Of course, straight lines cannot be drawn with the compasses, but any straight line arrived at in Euclidean construction can be determined by the compasses alone by finding two points of the line. Euclid proposed five common notions, five “axioms,” or common notions, and five geometric “postulates” :
